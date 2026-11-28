@@ -88,5 +88,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/fcitx5-skk
-        tag: 5.1.11
-        commit: 78bcf9c1d374d40ff9997e8630ea90f91c48ae78
+        tag: 5.1.12
+        commit: 176110dadead7f5ded4270ade22fe0bc96d8db3a
